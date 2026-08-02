@@ -1,20 +1,21 @@
-﻿# John Doe - Portfolio Website
+﻿# Kunj Prajapati — Portfolio Website
 
-A modern, professional, fully responsive portfolio website built with pure HTML5, CSS3, and Vanilla JavaScript.
+A modern, fully responsive personal portfolio built with pure HTML5, CSS3, and Vanilla JavaScript.
+
+## Live Demo
+[https://kunjprajapati70.github.io/Kunj-portfolio](https://kunjprajapati70.github.io/Kunj-portfolio)
 
 ## Features
 - Dark/Light theme toggle with localStorage persistence
 - Animated typing effect
 - Scroll-reveal animations
 - Animated skill progress bars
-- Counter animations
 - Project filtering (All / Frontend / Backend / Full Stack)
 - Contact form with JavaScript validation
 - Mobile-responsive hamburger menu
 - Scroll progress indicator
 - Back-to-top button
-- Smooth scrolling
-- Active navigation highlighting
+- Smooth scrolling & active nav highlighting
 
 ## Tech Stack
 - HTML5 (semantic)
@@ -25,7 +26,7 @@ A modern, professional, fully responsive portfolio website built with pure HTML5
 
 ## Project Structure
 ```
-portfolio/
+Kunj-portfolio/
 ├── index.html
 ├── css/
 │   ├── style.css         # Main styles
@@ -39,34 +40,46 @@ portfolio/
 │   ├── contact.js        # Form validation
 │   └── theme.js          # Dark/light theme
 ├── images/
-│   ├── profile/          # Profile photos
+│   ├── profile/          # kunj-img.png, kunj-img1.png
 │   ├── projects/         # Project screenshots
 │   ├── certificates/     # Certificate images
 │   └── icons/
 ├── assets/
-│   └── resume.pdf
+│   └── resume-kunj.pdf
 └── README.md
 ```
 
+## Projects
+| Project | Category | Tech | Demo |
+|---|---|---|---|
+| Airport Management System | Full Stack | React, Node.js, Express, MongoDB, Socket.IO, JWT | [Live](https://airport-managemant-1.onrender.com) |
+| Web Extension | Full Stack | React, Python, Flask, HTML, CSS, JS | [GitHub](https://github.com/Kunjprajapati70/web-extension-hackathone) |
+| Transport Management System | Full Stack | Node.js, Express, MongoDB | [Live](https://odoo-dupli-main.onrender.com) |
+| AI Jailbreaking Arena | Full Stack | React, Node.js, Express, MongoDB, Groq, Llama | [Live](https://ai-jailbreaking-main.onrender.com) |
+| MovieHub Clone | Frontend | HTML5, CSS3, JavaScript | [Live](https://moviehub-project.vercel.app) |
+
 ## Setup
-1. Clone or download the repository
-2. Add your profile photo at `images/profile/profile.jpg`
-3. Add project screenshots in `images/projects/`
-4. Add your resume PDF at `assets/resume.pdf`
-5. Edit data in `js/projects.js` to add your real projects and certifications
-6. Update personal info in `index.html`
-7. Deploy to GitHub Pages or any static host
+1. Clone the repository
+   ```bash
+   git clone https://github.com/Kunjprajapati70/Kunj-portfolio.git
+   cd Kunj-portfolio
+   ```
+2. Open `index.html` directly in a browser — no build step needed.
 
 ## Deployment (GitHub Pages)
 ```bash
-git init
 git add .
 git commit -m "Initial portfolio"
 git branch -M main
-git remote add origin https://github.com/yourusername/portfolio.git
+git remote add origin https://github.com/Kunjprajapati70/Kunj-portfolio.git
 git push -u origin main
 ```
-Then enable GitHub Pages in the repository Settings > Pages.
+Then enable GitHub Pages in Settings → Pages → Source: `main` branch.
+
+## Contact
+- Email: kunjoza04@gmail.com
+- LinkedIn: [linkedin.com/in/kunjprajapati](https://www.linkedin.com/in/kunjprajapati)
+- GitHub: [github.com/Kunjprajapati70](https://github.com/Kunjprajapati70)
 
 ## License
-MIT - Free to use and customize.
+MIT — Free to use and customize.
