@@ -60,7 +60,7 @@ const PROJECTS = [
     id: 4,
     name: 'AI Jailbreaking Arena',
     category: 'fullstack',
-    description: 'It is an AI JAILBREAKING game in whic you have to play with ai chatboot. WebSocket-powered chat application with rooms, direct messages.',
+    description: 'It is an AI JAILBREAKING game in which you have to play with ai chatboot. WebSocket-powered chat application with rooms, direct messages.',
     image: 'images/projects/aijail.png',
     tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'React.js', 'Express.js', 'MongoDB', 'Groq', 'Llama'],
     github: 'https://github.com/Kunjprajapati70/ai-jailbreaking-main',
