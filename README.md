@@ -45,7 +45,7 @@ Kunj-portfolio/
 │   ├── certificates/     # Certificate images
 │   └── icons/
 ├── assets/
-│   └── resume-kunj.pdf
+│   └── kunj-resume-updated.pdf
 └── README.md
 ```
 
@@ -55,8 +55,9 @@ Kunj-portfolio/
 | Airport Management System | Full Stack | React, Node.js, Express, MongoDB, Socket.IO, JWT | [Live](https://airport-managemant-1.onrender.com) |
 | Web Extension | Full Stack | React, Python, Flask, HTML, CSS, JS | [GitHub](https://github.com/Kunjprajapati70/web-extension-hackathone) |
 | Transport Management System | Full Stack | Node.js, Express, MongoDB | [Live](https://odoo-dupli-main.onrender.com) |
-| AI Jailbreaking Arena | Full Stack | React, Node.js, Express, MongoDB, Groq, Llama | [Live](https://ai-jailbreaking-main.onrender.com) |
-| MovieHub Clone | Frontend | HTML5, CSS3, JavaScript | [Live](https://moviehub-project.vercel.app) |
+| Garage Management System | Full Stack | React, Node.js, Express, MongoDB | [Live](https://kunj-gms.vercel.app) |
+| ERP-System | Full Stack | React, Node.js, Express, MongoDB | [Live](https://kunj-erp.vercel.app) |
+| Bookstore Management System | Full Stack | React, Node.js, Express, MongoDB | [Live](https://bookstore-management-kunj.vercel.app) |
 
 ## Setup
 1. Clone the repository
